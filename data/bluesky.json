@@ -2,6 +2,38 @@
   {
     "source": "bluesky",
     "kind": "repost",
+    "date": "2026-11-23T19:48:33.048Z",
+    "postedAt": "2026-11-23T17:04:18.063Z",
+    "url": "https://bsky.app/profile/lowrhoufo.bsky.social/post/3n2ymetcbos22",
+    "author": {
+      "name": "LOWρUFO 🇺🇦🇵🇸🌍",
+      "handle": "lowrhoufo.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hfrtjnhcfzvyrht2atilf3yw/bafkreie3bv5wyntbzkuzxbkcf2tepxvlespe2bip2emkeyaitslcplkewa"
+    },
+    "html": "<p>Things are only going to get weirder btw</p>"
+  },
+  {
+    "source": "bluesky",
+    "kind": "repost",
+    "date": "2026-11-22T03:19:27.549Z",
+    "postedAt": "2026-11-21T20:34:21.534Z",
+    "url": "https://bsky.app/profile/norvid-studies.bsky.social/post/3n2tx6ly6tk2x",
+    "author": {
+      "name": "norvid_studies",
+      "handle": "norvid-studies.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mssgex5rqek4wc66wgvzztbc/bafkreia22zac7plphlgyrv3rskecuq7dy4mwucvhvcpwclrunoomwikzky"
+    },
+    "html": "<p>superhuman unreadably gigabrained AI proof hitting the beyond the horizon target perfectly while the human proof explodes on the launchpad after 12 years of construction is kind of the visual metaphor for our times... the new age begins</p>",
+    "quote": {
+      "author": "Pekka Lund",
+      "handle": "pekka.bsky.social",
+      "text": "Meanwhile, Refine has published an updated audit report of the human/Masullo working document. \n\nIt seems to be fatally flawed.",
+      "url": "https://bsky.app/profile/pekka.bsky.social/post/3n2tmxbsn4s2j"
+    }
+  },
+  {
+    "source": "bluesky",
+    "kind": "repost",
     "date": "2026-11-19T17:21:17.352Z",
     "postedAt": "2026-11-19T17:02:36.838Z",
     "url": "https://bsky.app/profile/anthropicai.xmirror.bot/post/3n2okg5ck4e26",
@@ -1675,44 +1707,6 @@
       },
       {
         "src": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5hrsz3uqc4b4g365koefngs3/bafkreif2bdqie73lrwbz63k4v37bigcflxmlb7qtj674rl4fkdcqndb2yi",
-        "alt": ""
-      }
-    ]
-  },
-  {
-    "source": "bluesky",
-    "kind": "repost",
-    "date": "2025-02-24T22:12:44.052Z",
-    "postedAt": "2025-02-24T18:13:57.698Z",
-    "url": "https://bsky.app/profile/groundworkdsa.com/post/3liwxawp3dc25",
-    "author": {
-      "name": "Groundwork DSA",
-      "handle": "groundworkdsa.com",
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:cfme33yl4wjy4sunjtuhhc7d/bafkreifgfyvruog6rojbzvji2y2rhyoftbthubovk4xqhgtpk7lbt7niea"
-    },
-    "html": "<p>Congrats to <a href=\"https://bsky.app/profile/did:plc:zsmszfq3rqua7dnhr4f4sztw\" rel=\"noopener\">@nycmayorofficial.bsky.social</a>, who was just appointed to fill the NPC vacancy—we are excited for his leadership with DSA the rest of this term!<br><br>Kareem is most looking forward to helping lead our organizational response to fight back against Trump, &amp; ready to hit the ground running! 🦧🌹</p>",
-    "images": [
-      {
-        "src": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cfme33yl4wjy4sunjtuhhc7d/bafkreih7ipkesegscrf33xopc7dtaigp4oo2amee2heodq3w4tntcxniti",
-        "alt": ""
-      }
-    ]
-  },
-  {
-    "source": "bluesky",
-    "kind": "repost",
-    "date": "2025-02-10T13:31:19.551Z",
-    "postedAt": "2025-02-09T22:51:00.693Z",
-    "url": "https://bsky.app/profile/oosaemitter.bsky.social/post/3lhrpqjq3ds2x",
-    "author": {
-      "name": "Abandonment Isles 🌐🏴󠁧󠁢󠁳󠁣󠁴󠁿🇱🇹",
-      "handle": "oosaemitter.bsky.social",
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:pqfa5ati67db4mvm6gdsxfzz/bafkreiggyoclqocf2q46jds2c5fq2saubgjdzvd3lbaskltdoc5im4w52e"
-    },
-    "html": "<p>My guess is something like this:</p>",
-    "images": [
-      {
-        "src": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:pqfa5ati67db4mvm6gdsxfzz/bafkreihmis5gye4qudw42up3o676eole7khwvoqwlbvhrlfpczwzeqvxjm",
         "alt": ""
       }
     ]
