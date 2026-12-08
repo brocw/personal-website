@@ -2,6 +2,25 @@
   {
     "source": "bluesky",
     "kind": "repost",
+    "date": "2026-12-07T02:36:34.841Z",
+    "postedAt": "2026-12-05T23:36:11.428Z",
+    "url": "https://bsky.app/profile/jdp.extropian.net/post/3n3xhumwa722h",
+    "author": {
+      "name": "John David Pressman",
+      "handle": "jdp.extropian.net",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:5hhbgkktcpofpw4ovz6kjjau/bafkreignnoa2x3p27l2xsbcy56tk5eljpvnc6qcehavb7klfzhrvjadkhu"
+    },
+    "html": "<p>tbh for a GUI app the part that takes the longest with AI is going through every feature, interface, and menu, and insisting they be well designed and satisfying to use as opposed to mostly-functional, you gotta unleash your inner Steve Jobs and let little things bother you</p>",
+    "quote": {
+      "author": "🐔 Brian Bucklew 🐔 ₑͤ＞∿＜ₑͤ ∞🌮",
+      "handle": "unormal.bsky.social",
+      "text": "in the end I think the point will be in almost all video games the point is either some deranged goblin thought about every pixel or they didn't, and whether or not you use AI if you aren't a deranged goblin thinking about every pixel you fucked up bad at your job",
+      "url": "https://bsky.app/profile/unormal.bsky.social/post/3n3xe6d7fv22q"
+    }
+  },
+  {
+    "source": "bluesky",
+    "kind": "repost",
     "date": "2026-11-23T19:48:33.048Z",
     "postedAt": "2026-11-23T17:04:18.063Z",
     "url": "https://bsky.app/profile/lowrhoufo.bsky.social/post/3n2ymetcbos22",
@@ -1683,32 +1702,5 @@
       "description": "WASHINGTON—Promising a glorious future marked by limitless prosperity for the East Asian nation, President Donald Trump outlined a bold vision Tuesday night for a golden age of China. “Under my leader...",
       "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:a4pqq234yw7fqbddawjo7y35/bafkreiap74e37jdnzshdlq7d4fswyyxpi2hzdimimebfien75jzglwsrv4"
     }
-  },
-  {
-    "source": "bluesky",
-    "kind": "repost",
-    "date": "2025-02-26T19:48:15.957Z",
-    "postedAt": "2025-02-25T20:40:47.903Z",
-    "url": "https://bsky.app/profile/goangelo.bsky.social/post/3lizpwg7z422g",
-    "author": {
-      "name": "Angelo Carusone",
-      "handle": "goangelo.bsky.social",
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:5hrsz3uqc4b4g365koefngs3/bafkreib3472oaqguinnnavtoczscxcwwt22d5s4qvqipclpw532h4rfasq"
-    },
-    "html": "<p>Computer. Enhance!</p>",
-    "images": [
-      {
-        "src": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5hrsz3uqc4b4g365koefngs3/bafkreifbl4ejfy2rs4isso75fp2mnzst6xwko4hbvlfnqafwxduzxnpzee",
-        "alt": ""
-      },
-      {
-        "src": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5hrsz3uqc4b4g365koefngs3/bafkreihi6tdedvqahjg3d22sqotlvformr4kdcvkyq4l2gckmt6jucbjge",
-        "alt": ""
-      },
-      {
-        "src": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5hrsz3uqc4b4g365koefngs3/bafkreif2bdqie73lrwbz63k4v37bigcflxmlb7qtj674rl4fkdcqndb2yi",
-        "alt": ""
-      }
-    ]
   }
 ]
