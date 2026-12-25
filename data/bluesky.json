@@ -2,13 +2,32 @@
   {
     "source": "bluesky",
     "kind": "repost",
+    "date": "2026-12-24T14:41:48.746Z",
+    "postedAt": "2026-12-24T14:24:30.908Z",
+    "url": "https://bsky.app/profile/moultano.bsky.social/post/3n5gbvnkqns2w",
+    "author": {
+      "name": "Ryan Moulton",
+      "handle": "moultano.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:h25avmes6g7fgcddc3xj7qmg/bafkreifb43dvbcpgkqkaib5cnctcafx7o6ryy42treelxybngn7z57jwbm"
+    },
+    "html": "<p>&quot;AI is a normal technology.&quot;</p>",
+    "quote": {
+      "author": "Iska ⭔",
+      "handle": "iskamag.com",
+      "text": "okay I didn't quickly enough notice, the 'misaligned' AIs were not just lesbian, but also chinese.",
+      "url": "https://bsky.app/profile/iskamag.com/post/3n5f5slv5rk25"
+    }
+  },
+  {
+    "source": "bluesky",
+    "kind": "repost",
     "date": "2026-12-13T16:52:54.152Z",
     "postedAt": "2026-12-12T23:46:59.387Z",
     "url": "https://bsky.app/profile/vibecode.rodeo/post/3n4j3qf3lok2p",
     "author": {
       "name": "caranatar",
       "handle": "vibecode.rodeo",
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:tkzqhwl7yem3xbng3rnb5tv2/bafkreigvivtea3rhlkq5opz3libzzhxtzrjhrbmbmte5khrfrf3wwwgloi"
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:tkzqhwl7yem3xbng3rnb5tv2/bafkreignyjsugh4kajlsc6hqjyiivgkakecive7sjgi2scdgk3metw3dnq"
     },
     "html": "<p>My most crackpot belief is that we&#39;ll use LLMs to decode whale speech</p>",
     "quote": {
@@ -110,7 +129,7 @@
     "author": {
       "name": "penny",
       "handle": "hexmani.ac",
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:5szlrh3xkfxxsuu4mo6oe6h7/bafkreibteafpomj322vcu3onjufidu6b7bvgrjyasw5oegjjbegcma2l7u"
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:5szlrh3xkfxxsuu4mo6oe6h7/bafkreiaiu5kmphiowg2p437vyhch5cjszox3pjku25zg54pm6qgt233gdq"
     },
     "html": "<p>THE QWEN3-8B BARACK OBAMA NEURON</p>",
     "images": [
@@ -1682,25 +1701,6 @@
       "title": "AOC Rips “Tyrannical and Un-American” Arrest of Mahmoud Khalil",
       "description": "Representative Alexandria Ocasio-Cortez had a serious warning about the ICE arrest of Palestinian activist (and U.S. green card holder) Mahmoud Khalil.",
       "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:g6zrpwmibpkb6nkfweuns3mr/bafkreieq6i6l34zh2iqv6clhj6wyfplh7b6rxooag6sbqrf4icqlh4n5kq"
-    }
-  },
-  {
-    "source": "bluesky",
-    "kind": "repost",
-    "date": "2025-03-10T10:44:09.350Z",
-    "postedAt": "2025-03-10T00:57:21.541Z",
-    "url": "https://bsky.app/profile/bloomberg.com/post/3ljyduabbwc2p",
-    "author": {
-      "name": "Bloomberg News",
-      "handle": "bloomberg.com",
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:uewxgchsjy4kmtu7dcxa77us/bafkreiakf7idqsxdw6mur57feg2ns7hdhg6oalorn5celiio2ygxacrvhy"
-    },
-    "html": "<p>A Palestinian student activist at Columbia University who led anti-Israel protests last spring was detained by immigration authorities at his home.</p>",
-    "link": {
-      "url": "https://www.bloomberg.com/news/articles/2025-03-09/immigration-officials-detain-palestinian-activist-student?utm_source=bluesky&utm_medium=social&utm_content=business",
-      "title": "US Immigration Officials Detain Palestinian Activist Student",
-      "description": "A Palestinian student activist at Columbia University who led anti-Israel protests last spring was detained by immigration authorities at his home.",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:uewxgchsjy4kmtu7dcxa77us/bafkreidh3hswqhxailbacdo63n2ppjpphmr2nlaywbqxkkvqslrsqmvkri"
     }
   }
 ]
