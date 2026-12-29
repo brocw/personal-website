@@ -2,6 +2,25 @@
   {
     "source": "bluesky",
     "kind": "repost",
+    "date": "2026-12-28T15:29:48.045Z",
+    "postedAt": "2026-12-28T14:49:23.124Z",
+    "url": "https://bsky.app/profile/norvid-studies.bsky.social/post/3n5qf5siumc2j",
+    "author": {
+      "name": "norvid_studies",
+      "handle": "norvid-studies.bsky.social",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mssgex5rqek4wc66wgvzztbc/bafkreia22zac7plphlgyrv3rskecuq7dy4mwucvhvcpwclrunoomwikzky"
+    },
+    "html": "<p>lol</p>",
+    "images": [
+      {
+        "src": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mssgex5rqek4wc66wgvzztbc/bafkreienuoejcj3ycihe3dgmmtbnjufq64fpfzrqzkdh7jror325l2q7hm",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "source": "bluesky",
+    "kind": "repost",
     "date": "2026-12-24T14:41:48.746Z",
     "postedAt": "2026-12-24T14:24:30.908Z",
     "url": "https://bsky.app/profile/moultano.bsky.social/post/3n5gbvnkqns2w",
@@ -174,25 +193,6 @@
   {
     "source": "bluesky",
     "kind": "repost",
-    "date": "2026-10-13T16:57:58.363Z",
-    "postedAt": "2026-10-13T14:41:58.240Z",
-    "url": "https://bsky.app/profile/whstancil.bsky.social/post/3mxrbcl7bgs2c",
-    "author": {
-      "name": "Will Stancil",
-      "handle": "whstancil.bsky.social",
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7umvpuxe2vbrc3zrzuquzniu/bafkreiaorochvb4ahcpdbkwkofiwr657ogvmqbqdm57kwasejzv57wx2wi"
-    },
-    "html": "<p>It is absolutely bananas that one of the most prominent anti-AI experts in America is talking like this. <br><br>Talking to ChatGPT isn’t like doing heroin or downloading child porn. It will not hurt you and has no ethical valence. It will help you understand the nature of something that is now endemic.</p>",
-    "images": [
-      {
-        "src": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7umvpuxe2vbrc3zrzuquzniu/bafkreiefad6csuqzsuyfx3licfxngzrlv27wcjsqgj4p7fbtvmq7coso6q",
-        "alt": ""
-      }
-    ]
-  },
-  {
-    "source": "bluesky",
-    "kind": "repost",
     "date": "2026-10-03T12:52:19.968Z",
     "postedAt": "2026-10-03T00:26:45.541Z",
     "url": "https://bsky.app/profile/quantian.bsky.social/post/3mwwmu4y4422e",
@@ -286,25 +286,6 @@
         "alt": "Brain dump of \"psychology\" questions: How well can LLMs introspect? How coherent are their belief or value sets? What's up with personas -- are LLMs best understood as \"writing about a character,\" or have they \"become\" the character in some sense? Does the LLM have an agenda above and beyond what the Assistant wants? Do LLMs have explicit representations of goals or preferences? How can we tell which parts of the LLM's activations \"belong\" to the Assistant? Which kinds of reasoning necessarily route through \"verbalizable\" representations, and which don't? Do models think internally in phrases / sentences, like an inner monologue, or is it more like a jumble of concepts? Is the \"global workspace\" claim for real -- do models have a more \"conscious\" part of there activations and a more \"unconscious\" part? Can models tell when they're on-policy, and does it matter?\n\nBrain dump of \"biology\" questions: Why do models like to represent information on some tokens but not others? How do models bind thoughts or attributes to particular entities (special case of interest: how are thoughts bound to the Assistant). To what extent are important functions localized to small numbers of MLP neurons or attention heads? What parts of a model change most during post-training? Do models represent some information in a fundamentally \"cross-token\" way? Some concepts appear to be represented on low-dimensional nonlinear manifolds -- is there a taxonomy of these manifolds, and is their geometric structure important? Are models able to represent information in a compositional / hierarchical way, with a \"grammar\" that can't be described as linear / additive combinations of primitive concepts?\n3:41 AM · Sep 16, 2026\n·\n16.3K\nViews"
       }
     ]
-  },
-  {
-    "source": "bluesky",
-    "kind": "repost",
-    "date": "2026-09-16T15:09:43.067Z",
-    "postedAt": "2026-09-16T14:47:28.941Z",
-    "url": "https://bsky.app/profile/whstancil.bsky.social/post/3mvnezl4qyc2v",
-    "author": {
-      "name": "Will Stancil",
-      "handle": "whstancil.bsky.social",
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7umvpuxe2vbrc3zrzuquzniu/bafkreiaorochvb4ahcpdbkwkofiwr657ogvmqbqdm57kwasejzv57wx2wi"
-    },
-    "html": "<p>Guys the Hugging Face stuff isn’t marketing. This belief is not supported by anything but a need for it to be true, and a giant red flashing warning sign that you’re in a poisoned information environment, one where your peers are all reaffirming an outright delusion about what’s going on.</p>",
-    "quote": {
-      "author": "Not that proud",
-      "handle": "notthatproud.bsky.social",
-      "text": "There is some flim-flam, though, and it seems fairly incremental for many of us. OpenAI's announcement of the Hugging Face attack is *marketing*. It is also *marketing* when they all claim that they're building products that might KILL ALL HUMANS, but geez, no, they just can't stop doing it.",
-      "url": "https://bsky.app/profile/notthatproud.bsky.social/post/3mvneqw7t6k2o"
-    }
   },
   {
     "source": "bluesky",
@@ -1052,7 +1033,7 @@
     "postedAt": "2026-04-07T22:27:24.745Z",
     "url": "https://bsky.app/profile/uhactually.bsky.social/post/3miwt6tugbs2a",
     "author": {
-      "name": "karl rove knausgård",
+      "name": "🇨🇺 karl rove knausgård",
       "handle": "uhactually.bsky.social",
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:sc46g5523vdjf47bkz6orz7t/bafkreig6islgupvrw5v55doccrcuofudoo7bbv5xy3p462panvaswadzbi"
     },
@@ -1683,24 +1664,5 @@
         "alt": ""
       }
     ]
-  },
-  {
-    "source": "bluesky",
-    "kind": "repost",
-    "date": "2025-03-11T10:49:40.250Z",
-    "postedAt": "2025-03-10T20:24:01.122Z",
-    "url": "https://bsky.app/profile/newrepublic.com/post/3lk2f2fnaih2o",
-    "author": {
-      "name": "The New Republic",
-      "handle": "newrepublic.com",
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g6zrpwmibpkb6nkfweuns3mr/bafkreicx33jaceoe24vrfgij2rkfcjg6fxmabtjeslg4twmzrlwixkfq2q"
-    },
-    "html": "<p>Rep. Alexandria Ocasio-Cortex condemned ICE’s detainment of Mahmoud Khalil, calling it a “tyrannical” move.<br><br>“If the federal government can disappear a legal US permanent resident without reason or warrant, then they can disappear US citizens too.&quot;</p>",
-    "link": {
-      "url": "https://newrepublic.com/post/192558/aoc-ocasio-cortez-arrest-palestinian-activist-mahmoud-khalil",
-      "title": "AOC Rips “Tyrannical and Un-American” Arrest of Mahmoud Khalil",
-      "description": "Representative Alexandria Ocasio-Cortez had a serious warning about the ICE arrest of Palestinian activist (and U.S. green card holder) Mahmoud Khalil.",
-      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:g6zrpwmibpkb6nkfweuns3mr/bafkreieq6i6l34zh2iqv6clhj6wyfplh7b6rxooag6sbqrf4icqlh4n5kq"
-    }
   }
 ]
